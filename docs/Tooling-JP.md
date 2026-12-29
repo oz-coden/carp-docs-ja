@@ -6,6 +6,11 @@
 この文書は Carp の開発者・貢献者による英語原文を日本語に翻訳・編集した非公式の文書です。
 翻訳方針は [TRANSLATION.md](../TRANSLATION.md)、採用語は [GLOSSARY.md](../GLOSSARY.md) を参照してください。
 
+> **日本語版の補足**　[Carp Language Tools](https://github.com/oz-coden/carp-language-tools) は、この日本語訳を利用した非公式の開発ツールです。たとえば、`Array.length` のホバーで型と日本語の説明を確認できます。補完や定義への移動には、Carp 本体のインストールは不要です。
+>
+> - [VS Code 拡張の導入と使い方](https://github.com/oz-coden/carp-language-tools/blob/main/docs/vscode.ja.md)
+> - [Neovim などでの言語サーバーの設定](https://github.com/oz-coden/carp-language-tools/blob/main/SERVER.md)
+
 ## Vim
 
 [carp-vim(英語)](https://github.com/hellerve/carp-vim)
