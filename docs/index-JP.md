@@ -34,3 +34,5 @@
 - [Carp の新しいリリースごとに確認すること](ReleaseChecklist-JP.md)
 - [説明に使う用語についての補足](Terminology-JP.md)
 - [エディターのサポートと開発ツール](Tooling-JP.md)
+
+> **日本語版の補足**　[Carp Language Tools](https://github.com/oz-coden/carp-language-tools) を使うと、VS Code や Neovim のホバー機能で標準 API の日本語訳を確認できます。

@@ -5,6 +5,8 @@
 
 [Web 版の日本語ドキュメント](https://github.oz-coden.com/carp-language-documents-for-japanese/) では、ヘルプ索引から各文書を参照できます。
 
+エディターでコードを書きながら標準 API の日本語訳を参照するには、[Carp Language Tools](https://github.com/oz-coden/carp-language-tools) を利用できます。この日本語訳を収録した非公式の VS Code 拡張と、Neovim などで使える言語サーバーを提供しています。
+
 日本語訳について気になる点があれば、[問題の報告先](#問題の報告先-reporting-problems) を確認してください。
 
 ## Carp について (About Carp)
