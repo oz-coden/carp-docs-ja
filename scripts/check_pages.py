@@ -78,7 +78,7 @@ def check(destination: Path, baseurl: str, expected: set[str]) -> list[str]:
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('destination', type=Path)
-    parser.add_argument('--baseurl', default='/carp-language-documents-for-japanese')
+    parser.add_argument('--baseurl', default='/carp-docs-ja')
     args = parser.parse_args()
     data = json.loads((ROOT / 'translation-sources.json').read_text())
     sources = {entry['translation'] for entry in data['documents']}

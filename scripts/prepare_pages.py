@@ -70,7 +70,7 @@ def stage(root: Path, destination: Path, baseurl: str, url: str) -> int:
     shutil.copytree(root / '.pages', destination)
     config = {'baseurl': baseurl.rstrip('/'), 'url': url.rstrip('/').replace('http://', 'https://', 1),
               'upstream_commit': manifest['upstream_commit'],
-              'source_repository': 'https://github.com/oz-coden/carp-language-documents-for-japanese'}
+              'source_repository': 'https://github.com/oz-coden/carp-docs-ja'}
     with (destination / '_config.yml').open('a') as stream:
         for key, value in config.items():
             stream.write(f'{key}: {json.dumps(value, ensure_ascii=False)}\n')
@@ -93,8 +93,8 @@ def stage(root: Path, destination: Path, baseurl: str, url: str) -> int:
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--destination', type=Path, default=ROOT / '.pages-source')
-    parser.add_argument('--baseurl', default='/carp-language-documents-for-japanese')
-    parser.add_argument('--url', default='https://oz-coden.github.io')
+    parser.add_argument('--baseurl', default='/carp-docs-ja')
+    parser.add_argument('--url', default='https://github.oz-coden.com')
     args = parser.parse_args()
     count = stage(ROOT, args.destination, args.baseurl, args.url)
     print(f'Prepared {count} pages in {args.destination}')

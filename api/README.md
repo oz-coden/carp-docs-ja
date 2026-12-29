@@ -1,6 +1,6 @@
 # API リファレンスの翻訳 (API Reference Translation)
 
-[日本語 API リファレンス](https://github.oz-coden.com/carp-language-documents-for-japanese/api/core/index.html) は、Carp の固定コミット `9f6fa9c11989eadc272ec8b10eab6eb873ae0aa5` を対象としています。
+[日本語 API リファレンス](https://github.oz-coden.com/carp-docs-ja/api/core/index.html) は、Carp の固定コミット `9f6fa9c11989eadc272ec8b10eab6eb873ae0aa5` を対象としています。
 翻訳対象の版・用語・訳注は、[翻訳方針](../TRANSLATION.md) と [用語集](../GLOSSARY.md) に従います。
 
 Core の索引の案内文と、固定版の標準生成スクリプトが出力する 48 モジュール・グローバル定義 2 ページすべての概要・説明文を翻訳しています。翻訳範囲は、この標準生成スクリプトの生成対象に対応します。

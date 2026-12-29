@@ -3,7 +3,7 @@
 [Carp(英語)](https://github.com/carp-lang/Carp) プログラミング言語の公式ドキュメントを日本語に翻訳する、非公式のプロジェクトです。
 原著は Carp の開発者・貢献者によるものです。このリポジトリでは、日本語訳の作成、校正、用語と表記の統一を行っています。
 
-[Web 版の日本語ドキュメント](https://github.oz-coden.com/carp-language-documents-for-japanese/) では、ヘルプ索引から各文書を参照できます。
+[Web 版の日本語ドキュメント](https://github.oz-coden.com/carp-docs-ja/) では、ヘルプ索引から各文書を参照できます。
 
 エディターでコードを書きながら標準 API の日本語訳を参照するには、[Carp Language Tools](https://github.com/oz-coden/carp-language-tools) を利用できます。この日本語訳を収録した非公式の VS Code 拡張と、Neovim などで使える言語サーバーを提供しています。
 
@@ -107,7 +107,7 @@ Carp のコードを実行する手順は、[コードの実行方法](docs/HowT
 
 ## 標準ライブラリ API (Standard Library API)
 
-[日本語 API リファレンス](https://github.oz-coden.com/carp-language-documents-for-japanese/api/core/index.html) も公開しています。
+[日本語 API リファレンス](https://github.oz-coden.com/carp-docs-ja/api/core/index.html) も公開しています。
 Core の索引と、固定版の標準生成スクリプトが出力する 48 モジュール・グローバル定義 2 ページの概要・説明文を翻訳しています。対象 API 文書の一覧は [API 文書の翻訳・生成方針](api/README.md) を参照してください。
 全 1,259 項目の型と使用形式を掲載し、説明文のある 1,002 項目を翻訳済みです。原文に説明文がない項目は、その旨を表示しています。
 API 文書も同じ固定コミットを対象とし、[API 文書の翻訳・生成方針](api/README.md) に従って管理します。
@@ -122,7 +122,7 @@ API 文書も同じ固定コミットを対象とし、[API 文書の翻訳・�
 
 | 問題の対象 | 報告先 |
 | --- | --- |
-| 日本語訳の誤訳、訳抜け、表現、訳語、訳注、このリポジトリの文書やリンク | [このリポジトリの Issue](https://github.com/oz-coden/carp-language-documents-for-japanese/issues) |
+| 日本語訳の誤訳、訳抜け、表現、訳語、訳注、このリポジトリの文書やリンク | [このリポジトリの Issue](https://github.com/oz-coden/carp-docs-ja/issues) |
 | 英語原文そのもの、Carp 本体の仕様や実装 | [Carp 本家の Issue(英語)](https://github.com/carp-lang/Carp/issues) |
 
 日本語訳に関する問題は、本家の Issue、Gitter、Discord には報告せず、このリポジトリへ報告してください。原文にも同じ問題があるか判断できない場合は、まずこのリポジトリの Issue で相談してください。
