@@ -3,7 +3,7 @@
   "upstream_repository": "carp-lang/Carp",
   "upstream_commit": "9f6fa9c11989eadc272ec8b10eab6eb873ae0aa5",
   "generation": {
-    "workflow_run": "https://github.com/oz-coden/carp-language-documents-for-japanese/actions/runs/40210703403",
+    "workflow_run": "https://github.com/oz-coden/carp-docs-ja/actions/runs/40210703403",
     "ghc": "9.6.6",
     "resolver": "lts-22.44",
     "command": "stack exec -- carp docs/core/generate_core_docs.carp",

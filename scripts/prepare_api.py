@@ -348,9 +348,9 @@ def stage(root, destination, baseurl):
                 body += ('<details class="original" lang="en"><summary lang="ja">説明文の原文</summary>'
                          + literal(rewrite(entry['documentation'], info)) + '</details>')
             body += '</section>'
-        body += (f'<footer><a href="https://github.com/oz-coden/carp-language-documents-for-japanese/blob/main/{info["translation"]}">'
+        body += (f'<footer><a href="https://github.com/oz-coden/carp-docs-ja/blob/main/{info["translation"]}">'
                  '日本語訳のデータ</a> · '
-                 '<a href="https://github.com/oz-coden/carp-language-documents-for-japanese/issues">日本語訳の問題を報告</a>'
+                 '<a href="https://github.com/oz-coden/carp-docs-ja/issues">日本語訳の問題を報告</a>'
                  f' · <a href="{prefix}/TRANSLATION.html">翻訳方針</a></footer>')
         (target / f'{name}.html').write_text(wrap(name, body))
     return len(modules) + 1
@@ -389,7 +389,7 @@ def check_built(root, destination):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--destination', type=Path, default=ROOT / '.pages-source')
-    parser.add_argument('--baseurl', default='/carp-language-documents-for-japanese')
+    parser.add_argument('--baseurl', default='/carp-docs-ja')
     parser.add_argument('--check-built', type=Path)
     args = parser.parse_args()
     if args.check_built:

@@ -5,7 +5,7 @@
 
 ## 問題を報告する (Report a Problem)
 
-誤訳、訳抜け、日本語の表現、訳語、訳注、このリポジトリの文書やリンクに関する問題は、[このリポジトリの Issue](https://github.com/oz-coden/carp-language-documents-for-japanese/issues) へ報告してください。本家の Issue、Gitter、Discord へは報告しないでください。修正案を Pull Request として送ることもできます。
+誤訳、訳抜け、日本語の表現、訳語、訳注、このリポジトリの文書やリンクに関する問題は、[このリポジトリの Issue](https://github.com/oz-coden/carp-docs-ja/issues) へ報告してください。本家の Issue、Gitter、Discord へは報告しないでください。修正案を Pull Request として送ることもできます。
 
 報告には、対象ファイルと該当箇所、気になる点を記載してください。対応する英語原文や修正案が分かれば、併せて記載してください。
 

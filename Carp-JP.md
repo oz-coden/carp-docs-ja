@@ -10,7 +10,7 @@
 
 公式 Discord サーバーができました ([招待リンク(英語)](https://discord.gg/yyjnBcMqYM))。今後、言語に関する議論は主にこちらで行われることになりそうです。ぜひ参加してください！
 
-> 訳注: この Discord は Carp 本家のコミュニティです。日本語訳や訳注の問題は、本家ではなく [このリポジトリの Issue](https://github.com/oz-coden/carp-language-documents-for-japanese/issues) へ報告してください。翻訳の問題か原文の問題か判断できない場合も、まずこちらへ相談してください。
+> 訳注: この Discord は Carp 本家のコミュニティです。日本語訳や訳注の問題は、本家ではなく [このリポジトリの Issue](https://github.com/oz-coden/carp-docs-ja/issues) へ報告してください。翻訳の問題か原文の問題か判断できない場合も、まずこちらへ相談してください。
 
 [Linux CI(英語)](https://github.com/carp-lang/Carp/actions?query=workflow%3A%22Linux+CI%22) · [MacOS CI(英語)](https://github.com/carp-lang/Carp/actions?query=workflow%3A%22MacOS+CI%22) · [Windows CI(英語)](https://github.com/carp-lang/Carp/actions?query=workflow%3A%22Windows+CI%22)
 
@@ -39,11 +39,11 @@ Carp の主な特徴は、次のとおりです。
 - [Carp 言語ガイド](docs/LanguageGuide-JP.md): 言語の構文と意味論を説明しています。
 - [Core のドキュメント(英語)](http://carp-lang.github.io/carp-docs/core/core_index.html): 標準ライブラリのドキュメントです。
 
-> 訳注: この翻訳と同じ対象版の [日本語 API リファレンス](https://github.oz-coden.com/carp-language-documents-for-japanese/api/core/index.html) も参照できます。
+> 訳注: この翻訳と同じ対象版の [日本語 API リファレンス](https://github.oz-coden.com/carp-docs-ja/api/core/index.html) も参照できます。
 
 [Gitter のチャットに参加する(英語)](https://gitter.im/eriksvedang/Carp?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
-> 訳注: この Gitter は Carp 本家のチャットです。日本語訳に関する報告・相談は、[このリポジトリの Issue](https://github.com/oz-coden/carp-language-documents-for-japanese/issues) へお願いします。
+> 訳注: この Gitter は Carp 本家のチャットです。日本語訳に関する報告・相談は、[このリポジトリの Issue](https://github.com/oz-coden/carp-docs-ja/issues) へお願いします。
 
 ## 最小限の例 (A Very Small Example)
 
